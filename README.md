@@ -1,13 +1,30 @@
-# Sarda's Portfolio (2D)
+# Sarda's portfolio
 
-A hand-illustrated 2D portfolio: a hero with an About section, a bookshelf of four case studies, and a contact footer.
+A one-page, hand-illustrated portfolio: hero, about, work (four case-study books), what I do, testimonials and contact.
 
-- `index.html` lists every version.
-- `hero/` holds the page versions. `hero-contact.html` is the latest; `hero-white.html` and `hero-scroll.html` are variants; `hero.html` and `hero-blink.html` are earlier ones.
-- `bookshelf/bookshelf.html` is the standalone case-study bookshelf.
-- `screenshots/` holds design-review screenshots.
+The whole site is `index.html`, with its images and fonts in `assets/`.
 
-Each HTML file is self-contained (images inlined), so open it directly in a browser.
+## Run it locally
+
+```bash
+npm install
+npm start
+```
+
+Then open http://localhost:3000
+
+## Deploy
+
+Any static host works; there is no build step. With Vercel:
+
+```bash
+npx vercel --prod
+```
+
+## Other files
+- `hero/` holds older versions of the page; `bookshelf/` an early standalone bookshelf; `screenshots/` design-review shots. None of them are linked from the site.
+- `assets/fonts/` holds Geist and Geist Serif (by Vercel, SIL Open Font License, see `Geist-OFL.txt`), so they are fine to deploy.
+- `fonts/` holds the old Advercase demo font. The page no longer uses it; it is personal-use only and is not committed.
 
 ## Case studies
 - Valentine with Zepto

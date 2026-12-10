@@ -1,0 +1,6 @@
+# Old Advercase demo font: licensed for personal use only, must not be redistributed
+/fonts/
+
+node_modules/
+.DS_Store
+.claude/
