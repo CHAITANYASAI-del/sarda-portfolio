@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/img/share.jpg" alt="Hiee, I’m Sarda. Sarda smiling, sitting cross-legged on a retro monitor that says: Hiring? Available for work" width="100%">
+  <img src="assets/img/share.jpg" alt="Hey, I’m Sarda. Sarda smiling, sitting cross-legged on a retro monitor that says: Hiring? Available for work" width="100%">
 </p>
 
 <h1 align="center">Sarda’s portfolio</h1>
