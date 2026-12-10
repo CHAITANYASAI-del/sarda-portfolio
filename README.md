@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/banner.jpg" alt="Sarda, product designer, smiling and sitting cross-legged on a retro monitor that says: Hiring? Available for work" width="100%">
+  <img src="assets/img/share.jpg" alt="Hiee, I’m Sarda. Sarda smiling, sitting cross-legged on a retro monitor that says: Hiring? Available for work" width="100%">
 </p>
 
 <h1 align="center">Sarda’s portfolio</h1>
@@ -48,6 +48,6 @@ favicon.ico     browser tab icon
 package.json    only for npm start
 ```
 
-To change the picture people see when the link is shared, replace `assets/img/share.jpg` (1200 x 630, keep the important part in the middle square).
+To change the picture at the top of this page and in link previews, replace `assets/img/share.jpg` (1200 x 630, keep the important part in the middle square).
 
 Fonts are Geist and Geist Serif by Vercel, under the [SIL Open Font License](assets/fonts/Geist-OFL.txt).
