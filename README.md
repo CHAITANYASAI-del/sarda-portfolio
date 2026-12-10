@@ -5,8 +5,12 @@
 <h1 align="center">Sarda’s portfolio</h1>
 
 <p align="center">
-  Product designer with 2+ years of making products click.<br>
-  Before that, a lab coat in biotech. Available for work.
+  I’ve been making products click for 2+ years. Before that, I wore a lab coat in biotech.<br>
+  I swapped it for Figma, but I still treat every idea like an experiment.
+</p>
+
+<p align="center">
+  Asking “why?” is my love language.
 </p>
 
 <p align="center">
