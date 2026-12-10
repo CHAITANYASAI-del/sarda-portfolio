@@ -530,6 +530,8 @@
   .fc-face { position: absolute; inset: 0; border-radius: 20px; overflow: hidden; backface-visibility: hidden; -webkit-backface-visibility: hidden;
              box-shadow: 0 24px 48px -12px rgba(4, 34, 64, .45), inset 0 0 0 1px rgba(255, 255, 255, .22); }
   /* front: soft vertical gradient, hand-drawn white line work, a sparkle and the service name */
+  /* Safari, and so every iPhone browser, lets parts of the hidden side show through: turn that side off at the half turn */
+  .fc-card.flip > .fc-front, .fc-card:not(.flip) > .fc-back { opacity: 0; }
   .fc-front { background: linear-gradient(180deg, var(--g1) 0%, var(--g2) 100%); color: #fff; }
   .fc-front::after { content: ""; position: absolute; inset: 0; background: radial-gradient(120% 70% at 30% 0%, rgba(255, 255, 255, .28), transparent 60%); pointer-events: none; }
   .fc-doodle { position: absolute; left: 0; top: 0; width: 100%; height: 120px; fill: none; stroke: #fff; stroke-width: 2.2; stroke-linecap: round; opacity: .55; }
@@ -838,7 +840,7 @@
   @keyframes fetchDot { 0%, 60%, 100% { opacity: .25; } 30% { opacity: 1; } }
   .dcard p { margin: 0; }
   .dc-top { display: flex; align-items: center; gap: calc(20 * var(--u)); }
-  .dc-bf { position: relative; flex: none; align-self: stretch; aspect-ratio: 306 / 207; }   /* empty box, so only the name + role block sets the height */
+  .dc-bf { position: relative; flex: none; width: calc(110 * var(--u)); height: calc(74.4 * var(--u)); }   /* = the name + role block; sized outright because Safari gives a stretched aspect-ratio box no width */
   .dc-dp { position: absolute; inset: 0; width: 100%; height: 100%; display: block; object-fit: contain; }
   .dc-name { font: 400 calc(40 * var(--u))/1 "Geist Serif", Georgia, "Times New Roman", serif; letter-spacing: -.03em; }
   .dc-role { margin-top: calc(8 * var(--u)) !important; font-size: calc(22 * var(--u)); line-height: 1.2; color: #A3A3A3; }
@@ -1610,10 +1612,10 @@
         var svgT = document.querySelector('svg.trail'), p = document.getElementById('trailPath');
         svgT.setAttribute('viewBox', '0 0 480 7000'); svgT.style.width = '480px'; svgT.style.height = '7000px';
         // same route as the desktop beam: over the copy, into the device's knob and behind its screen, then down through the middle of the Esc key and out under it
-        p.setAttribute('d', 'M58 866 C62.3 873.7 71.3 899.7 84 912 C96.7 924.3 114 933.7 134 940 C154 946.3 178 948 204 950 C230 952 262.7 949.3 290 952 C317.3 954.7 345.7 957 368 966 C390.3 975 410.2 989 424 1006 C437.8 1023 445.7 1044 451 1068 C456.3 1092 455.3 1121.3 456 1150 C456.7 1178.7 455.8 1210 455 1240 C454.2 1270 453.5 1299.3 451 1330 C448.5 1360.7 446.5 1392.3 440 1424 C433.5 1455.7 424.7 1489.8 412 1520 C399.3 1550.2 380.7 1577.7 364 1605 C347.3 1632.3 328.7 1657.8 312 1684 C295.3 1710.2 279.3 1735.7 264 1762 C248.7 1788.3 233.5 1818.2 220 1842 C206.5 1865.8 193.8 1883.5 183 1905 C172.2 1926.5 161.2 1948 155 1971 C148.8 1994 143.7 2019 146 2043 C148.3 2067 156.7 2093.5 169 2115 C181.3 2136.5 200.5 2156 220 2172 C239.5 2188 263.2 2199.5 286 2211 C308.8 2222.5 335.2 2229.7 357 2241 C378.8 2252.3 401.7 2262.8 417 2279 C432.3 2295.2 442.5 2315.2 449 2338 C455.5 2360.8 454.8 2389.7 456 2416 C457.2 2442.3 458 2470.2 456 2496 C454 2521.8 452.3 2550.5 444 2571 C435.7 2591.5 421.7 2607.5 406 2619 C390.3 2630.5 367.7 2636.2 350 2640 C332.3 2643.8 308.3 2641.7 300 2642');
+        p.setAttribute('d', 'M58 870 C62.3 877.7 71.3 899.7 84 912 C96.7 924.3 114 933.7 134 940 C154 946.3 178 948 204 950 C230 952 262.7 949.3 290 952 C317.3 954.7 345.7 957 368 966 C390.3 975 410.2 989 424 1006 C437.8 1023 445.7 1044 451 1068 C456.3 1092 455.3 1121.3 456 1150 C456.7 1178.7 455.8 1210 455 1240 C454.2 1270 453.5 1299.3 451 1330 C448.5 1360.7 446.5 1392.3 440 1424 C433.5 1455.7 424.7 1489.8 412 1520 C399.3 1550.2 380.7 1577.7 364 1605 C347.3 1632.3 328.7 1657.8 312 1684 C295.3 1710.2 279.3 1735.7 264 1762 C248.7 1788.3 233.5 1818.2 220 1842 C206.5 1865.8 193.8 1883.5 183 1905 C172.2 1926.5 161.2 1948 155 1971 C148.8 1994 143.7 2019 146 2043 C148.3 2067 156.7 2093.5 169 2115 C181.3 2136.5 200.5 2156 220 2172 C239.5 2188 263.2 2199.5 286 2211 C308.8 2222.5 335.2 2229.7 357 2241 C378.8 2252.3 401.7 2262.8 417 2279 C432.3 2295.2 442.5 2315.2 449 2338 C455.5 2360.8 454.8 2389.7 456 2416 C457.2 2442.3 458 2470.2 456 2496 C454 2521.8 452.3 2550.5 444 2571 C435.7 2591.5 421.7 2607.5 406 2619 C390.3 2630.5 367.7 2636.2 350 2640 C332.3 2643.8 308.3 2641.7 300 2642');
         ['trailTail', 'trailHead'].forEach(function (id) {
-          var e = document.getElementById(id); e.setAttribute('rx', '19.2'); e.setAttribute('ry', '27.6');
-          e.setAttribute('transform', 'translate(58 866)');
+          var e = document.getElementById(id); e.setAttribute('rx', '19.2'); e.setAttribute('ry', '19.2');
+          e.setAttribute('transform', 'translate(58 870)');
         });
         p.style.strokeWidth = (2 * 19.2) + 'px';
         var fg = document.querySelector('.flood-grid'), ft = document.querySelector('.foot');
@@ -1625,6 +1627,11 @@
         }
       })();
     }
+    if (window.__T) (function () {   // the ribbon hangs 40px lower on tablets: start the beam lower too, so it stays hidden behind it
+      var p = document.getElementById('trailPath'), seg = p.getAttribute('d').split(/(?=C)/), end;
+      do { end = seg.splice(1, 1)[0].slice(1).trim().split(/[ ,]+/).slice(-2); } while (+end[1] < 933 && seg.length > 2);
+      seg[0] = 'M' + end.join(' ') + ' '; p.setAttribute('d', seg.join(''));
+    })();
     var path = document.getElementById('trailPath'), head = document.getElementById('trailHead'), grad = document.getElementById('trailGrad');
     var shineP = path.cloneNode(false); shineP.id = 'trailShine'; shineP.removeAttribute('style'); path.parentNode.insertBefore(shineP, path.nextSibling);
     var wrap = document.querySelector('.hero-wrap');
@@ -1964,7 +1971,7 @@ function step(now) {
       q.vel += f * dt; q.v += q.vel * dt;
       if (Math.abs(q.vel) > 0.01 || Math.abs(q.v - q.t) > 0.01) moving = true;
     });
-    el.style.transform = (STK ? `translate(${s.x.v.toFixed(2)}px,${s.y.v.toFixed(2)}px) perspective(1500px) translateZ(${s.z.v.toFixed(2)}px)` : `translate3d(${s.x.v.toFixed(2)}px,${s.y.v.toFixed(2)}px,${s.z.v.toFixed(2)}px)`) + ` rotateY(${s.ry.v.toFixed(2)}deg) rotateX(${s.rx.v.toFixed(2)}deg)`;
+    el.style.transform = (STK ? `translate(${s.x.v.toFixed(2)}px,${(s.y.v - base(i).y).toFixed(2)}px) perspective(1500px) translateZ(${s.z.v.toFixed(2)}px)` : `translate3d(${s.x.v.toFixed(2)}px,${s.y.v.toFixed(2)}px,${s.z.v.toFixed(2)}px)`) + ` rotateY(${s.ry.v.toFixed(2)}deg) rotateX(${s.rx.v.toFixed(2)}deg)`;
     fronts[i].style.setProperty("--sheen", Math.max(0, s.sh.v).toFixed(3));
     const k = base(i).k, lift = Math.max(0, (s.z.v - base(i).z) / (240 * k));   // 0 resting .. 1 lifted
     shadows[i].style.transform = `translate(${s.x.v.toFixed(2)}px,${STK ? base(i).y : 0}px) scale(${(1 + lift * 0.3).toFixed(3)}, ${(1 + lift * 0.5).toFixed(3)})`;
@@ -1973,6 +1980,7 @@ function step(now) {
   raf = moving ? requestAnimationFrame(step) : 0;
 }
 // snap to the hidden entrance pose, then spring in when the shelf scrolls into view
+if (STK) books.forEach((el, i) => { el.style.marginTop = base(i).y + "px"; });   // rows are layout, not part of the 3D transform: Safari skews books moved that far by it
 targets(); books.forEach((_, i) => KEYS.forEach((key) => (S[i][key].v = S[i][key].t)));
 if (STK) {                                                     // each book springs in as it scrolls into view
   const io = new IntersectionObserver((es) => es.forEach((e) => {
@@ -2300,7 +2308,7 @@ books.forEach((book, i) => {
     function paint(v) {
       cards.forEach(function (c, i) { var t = v[i];
         c.style.transform = 'translate(' + t.x.toFixed(1) + 'px,' + t.y.toFixed(1) + 'px) rotate(' + t.r.toFixed(2) + 'deg) scale(' + t.s.toFixed(3) + ')';
-        c.firstElementChild.style.transform = 'perspective(1200px) rotateY(' + t.a.toFixed(1) + 'deg)';
+        c.firstElementChild.style.transform = 'perspective(1200px) rotateY(' + t.a.toFixed(1) + 'deg)'; c.firstElementChild.classList.toggle('flip', t.a < -90);
         c.style.zIndex = t.a < -90 ? 20 + i : 10 - i; });
     }
     var K = 300, C = 34, vel = null;
@@ -2317,7 +2325,8 @@ books.forEach((book, i) => {
     function phoneUpdate() {
       var vh = innerHeight;
       cards.forEach(function (c) { var r = c.getBoundingClientRect(), p = ease(clamp((vh * .86 - r.top) / (vh * .36)));
-        c.firstElementChild.style.transform = 'perspective(1200px) scale(' + (window.__M ? 1.38 : 1.95) + ') rotateY(' + (-180 * p).toFixed(1) + 'deg)'; });
+        c.firstElementChild.style.transform = 'perspective(1200px) scale(' + (window.__M ? 1.38 : 1.95) + ') rotateY(' + (-180 * p).toFixed(1) + 'deg)';
+        c.firstElementChild.classList.toggle('flip', p > .5); });
     }
     function update() {
       if (window.__M || window.__T) { phoneUpdate(); return; }   // phones and tablets: a plain grid, each card flips as it scrolls up
