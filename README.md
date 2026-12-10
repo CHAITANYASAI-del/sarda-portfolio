@@ -1,33 +1,53 @@
-# Sarda's portfolio
+<p align="center">
+  <img src=".github/banner.jpg" alt="Sarda, product designer, smiling and sitting cross-legged on a retro monitor that says: Hiring? Available for work" width="100%">
+</p>
 
-A one-page, hand-illustrated portfolio: hero, about, work (four case-study books), what I do, testimonials and contact.
+<h1 align="center">Sarda’s portfolio</h1>
 
-The whole site is `index.html`, with its images and fonts in `assets/`.
+<p align="center">
+  Product designer with 2+ years of making products click.<br>
+  Before that, a lab coat in biotech. Available for work.
+</p>
 
-## Run it locally
+<p align="center">
+  <a href="https://cal.com/uxsarda/30min"><b>Let’s talk</b></a> ·
+  <a href="https://www.linkedin.com/in/kumari-sarda-rani">LinkedIn</a> ·
+  <a href="https://x.com/ranisarda19">X</a>
+</p>
+
+## Selected work
+
+| Project | What it is |
+| --- | --- |
+| [Valentine with Zepto](https://medium.com/design-bootcamp/crafting-love-through-ai-valentine-with-zepto-a-ux-case-study-25168d1378d0) | Crafting love through AI |
+| [ZuAI](https://www.behance.net/gallery/257690619/Mock-exam-Students-Finish) | Reimagining mock exams to bring 2x daily users |
+| [Skill Proof](https://skillprooof.vercel.app/) | Live product |
+| [Professor Curious](https://www.behance.net/gallery/257505739/Reducing-the-value-gap-Trial-conversion-8-to-35) | Trial to paid conversion, from 8% to 35% |
+
+## Deploy on Vercel
+
+1. In Vercel, choose **Add New → Project** and import this repo.
+2. Leave every setting as it is and press **Deploy**.
+
+It is a plain static site, so there is nothing to build or install. Every push to `main` goes live on its own.
+
+## Run it on your computer
 
 ```bash
-npm install
 npm start
 ```
 
 Then open http://localhost:3000
 
-## Deploy
+## What’s inside
 
-Any static host works; there is no build step. With Vercel:
-
-```bash
-npx vercel --prod
+```text
+index.html      the whole site
+assets/         images and fonts
+favicon.ico     browser tab icon
+package.json    only for npm start
 ```
 
-## Other files
-- `hero/` holds older versions of the page; `bookshelf/` an early standalone bookshelf; `screenshots/` design-review shots. None of them are linked from the site.
-- `assets/fonts/` holds Geist and Geist Serif (by Vercel, SIL Open Font License, see `Geist-OFL.txt`), so they are fine to deploy.
-- `fonts/` holds the old Advercase demo font. The page no longer uses it; it is personal-use only and is not committed.
+To change the picture people see when the link is shared, replace `assets/img/share.jpg` (1200 x 630, keep the important part in the middle square).
 
-## Case studies
-- Valentine with Zepto
-- Trial to paid conversion 8% to 35% (Professor Curious)
-- Skill Proof
-- Reimagining Mock Exam to Bring 2x Daily Users (ZuAI)
+Fonts are Geist and Geist Serif by Vercel, under the [SIL Open Font License](assets/fonts/Geist-OFL.txt).

@@ -4,9 +4,6 @@
   "private": true,
   "description": "Sarda's one-page portfolio",
   "scripts": {
-    "start": "serve . --listen 3000 --no-clipboard"
-  },
-  "devDependencies": {
-    "serve": "^14.2.4"
+    "start": "npx --yes serve . --listen 3000 --no-clipboard"
   }
 }
