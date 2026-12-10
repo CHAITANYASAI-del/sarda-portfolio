@@ -1346,7 +1346,7 @@
   .m .about .body, .m .next .body { font-size: 19px; line-height: 1.42; }
   .m .about h2, .m .next h2 { font-size: 44px; }
   .m .shelfsec h2, .m .desk h2, .m .rc-head h2 { font-size: 56px; }
-  .m .about .device { top: 388px; left: 36px; width: 500px; transform-origin: 442px 70px; }
+  .m .about .device { top: 388px; left: 108px; width: 470px; transform-origin: 415px 66px; }   /* knob sits on the beam, as on desktop */
   .m .next { top: 1796px; height: 850px; }
   .m .next .claw { left: -70px; top: 34px; width: 350px; }
   .m .next .copy { top: 536px; }
@@ -1597,8 +1597,8 @@
       (function () {
         var svgT = document.querySelector('svg.trail'), p = document.getElementById('trailPath');
         svgT.setAttribute('viewBox', '0 0 480 7000'); svgT.style.width = '480px'; svgT.style.height = '7000px';
-        // same route as the desktop beam: behind the tablet's right side, out under it, round behind the claw and Esc key, out under the key, down beside the copy
-        p.setAttribute('d', 'M58 866 C62.3 873.7 71.3 899.7 84 912 C96.7 924.3 114 933.7 134 940 C154 946.3 178 948 204 950 C230 952 262.7 949.3 290 952 C317.3 954.7 345.7 957 368 966 C390.3 975 410 989 424 1006 C438 1023 446.5 1044 452 1068 C457.5 1092 456.3 1118 457 1150 C457.7 1182 456.2 1226.7 456 1260 C455.8 1293.3 458 1318.3 456 1350 C454 1381.7 451 1416.7 444 1450 C437 1483.3 427 1517 414 1550 C401 1583 385 1618.3 366 1648 C347 1677.7 324.7 1703 300 1728 C275.3 1753 244 1774.7 218 1798 C192 1821.3 164.8 1843 144 1868 C123.2 1893 104.7 1920 93 1948 C81.3 1976 75.2 2006.3 74 2036 C72.8 2065.7 75.7 2098.5 86 2126 C96.3 2153.5 114.5 2180.3 136 2201 C157.5 2221.7 186 2238.5 215 2250 C244 2261.5 280.5 2263 310 2270 C339.5 2277 370.2 2280 392 2292 C413.8 2304 430.3 2321.3 441 2342 C451.7 2362.7 453.5 2390.3 456 2416 C458.5 2441.7 458 2470.2 456 2496 C454 2521.8 452.3 2550.5 444 2571 C435.7 2591.5 421.7 2607.5 406 2619 C390.3 2630.5 367.7 2636.2 350 2640 C332.3 2643.8 308.3 2641.7 300 2642');
+        // same route as the desktop beam: over the copy, into the device's knob and behind its screen, then down through the middle of the Esc key and out under it
+        p.setAttribute('d', 'M58 866 C62.3 873.7 71.3 899.7 84 912 C96.7 924.3 114 933.7 134 940 C154 946.3 178 948 204 950 C230 952 262.7 949.3 290 952 C317.3 954.7 345.7 957 368 966 C390.3 975 410.2 989 424 1006 C437.8 1023 445.7 1044 451 1068 C456.3 1092 455.3 1121.3 456 1150 C456.7 1178.7 455.8 1210 455 1240 C454.2 1270 453.5 1299.3 451 1330 C448.5 1360.7 446.5 1392.3 440 1424 C433.5 1455.7 424.7 1489.8 412 1520 C399.3 1550.2 380.7 1577.7 364 1605 C347.3 1632.3 328.7 1657.8 312 1684 C295.3 1710.2 279.3 1735.7 264 1762 C248.7 1788.3 233.5 1818.2 220 1842 C206.5 1865.8 193.8 1883.5 183 1905 C172.2 1926.5 161.2 1948 155 1971 C148.8 1994 143.7 2019 146 2043 C148.3 2067 156.7 2093.5 169 2115 C181.3 2136.5 200.5 2156 220 2172 C239.5 2188 263.2 2199.5 286 2211 C308.8 2222.5 335.2 2229.7 357 2241 C378.8 2252.3 401.7 2262.8 417 2279 C432.3 2295.2 442.5 2315.2 449 2338 C455.5 2360.8 454.8 2389.7 456 2416 C457.2 2442.3 458 2470.2 456 2496 C454 2521.8 452.3 2550.5 444 2571 C435.7 2591.5 421.7 2607.5 406 2619 C390.3 2630.5 367.7 2636.2 350 2640 C332.3 2643.8 308.3 2641.7 300 2642');
         ['trailTail', 'trailHead'].forEach(function (id) {
           var e = document.getElementById(id); e.setAttribute('rx', '19.2'); e.setAttribute('ry', '27.6');
           e.setAttribute('transform', 'translate(58 866)');
