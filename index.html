@@ -1352,7 +1352,7 @@
   .bk-cap span { font: 400 18px/1.35 "Geist", system-ui, -apple-system, "Segoe UI", sans-serif; text-wrap: balance; opacity: .88; }
 
   /* ---- phone: every section is one column; tops follow from the heights, so nothing needs hand-placing ---- */
-  .m .hero { --y-work: 2666px; --h-work: 2690px; --h-desk: 2080px; --h-words: 2930px;
+  .m .hero { --y-work: 2666px; --h-work: 2660px; --h-desk: 2080px; --h-words: 2930px;
              --y-desk: calc(var(--y-work) + var(--h-work)); --y-words: calc(var(--y-desk) + var(--h-desk)); }
   .m .about { height: 916px; }
   .m .about .copy { top: 112px; }
@@ -1365,8 +1365,9 @@
   .m .next .claw { left: -70px; top: 34px; width: 350px; }
   .m .next .copy { top: 536px; }
   .m .shelfsec[id] { top: var(--y-work); height: var(--h-work); padding-top: 40px; gap: 22px; }
-  .m .shelfsec .shelf { --k: 1.2; height: 2540px; }
+  .m .shelfsec .shelf { --k: 1.2; height: 2510px; }
   .m .bk-cap { left: 30px; right: 30px; top: calc(var(--ri) * 636px + 530px); }
+  .m .bk-cap span { display: none; }   /* phone: titles only */
   .m .desk { top: var(--y-desk); height: var(--h-desk); }
   .m .fc-stage { height: var(--h-desk); }
   .m .desk .intro { top: 40px; }
