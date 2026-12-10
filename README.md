@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://cal.com/uxsarda/30min"><b>Let’s talk</b></a> ·
+  <a href="https://sardaportfolio.s.gy/Calcom"><b>Let’s talk</b></a> ·
   <a href="https://www.linkedin.com/in/kumari-sarda-rani">LinkedIn</a> ·
   <a href="https://x.com/ranisarda19">X</a>
 </p>
@@ -23,10 +23,10 @@
 
 | Project | What it is |
 | --- | --- |
-| [Valentine with Zepto](https://medium.com/design-bootcamp/crafting-love-through-ai-valentine-with-zepto-a-ux-case-study-25168d1378d0) | Crafting love through AI |
-| [ZuAI](https://www.behance.net/gallery/257690619/Mock-exam-Students-Finish) | Reimagining mock exams to bring 2x daily users |
-| [Skill Proof](https://skillprooof.vercel.app/) | Live product |
-| [Professor Curious](https://www.behance.net/gallery/257505739/Reducing-the-value-gap-Trial-conversion-8-to-35) | Trial to paid conversion, from 8% to 35% |
+| [Valentine with Zepto](https://sardaportfolio.s.gy/ValentinewithZepto) | Crafting love through AI |
+| [ZuAI](https://sardaportfolio.s.gy/Questt) | Reimagining mock exams to bring 2x daily users |
+| [Skill Proof](https://sardaportfolio.s.gy/Skillproof) | Live product |
+| [Professor Curious](https://sardaportfolio.s.gy/ProfessorCurious-CaseStudy) | Trial to paid conversion, from 8% to 35% |
 
 ## Deploy on Vercel
 
