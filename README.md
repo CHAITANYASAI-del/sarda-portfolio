@@ -55,3 +55,7 @@ package.json    only for npm start
 To change the picture at the top of this page and in link previews, replace `assets/img/share.jpg` (1200 x 630, keep the important part in the middle square).
 
 Fonts are Geist and Geist Serif by Vercel, under the [SIL Open Font License](assets/fonts/Geist-OFL.txt).
+
+## License
+
+© 2026 Kumari Sarda Rani. All rights reserved. Please don’t copy or reuse this site, its design or its content without permission. See [LICENSE](LICENSE).

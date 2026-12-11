@@ -2,6 +2,7 @@
   "name": "sarda-portfolio",
   "version": "1.0.0",
   "private": true,
+  "license": "UNLICENSED",
   "description": "Sarda's one-page portfolio",
   "scripts": {
     "start": "npx --yes serve . --listen 3000 --no-clipboard"
